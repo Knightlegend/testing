@@ -1,2 +1,2 @@
-file B in main branch
+file B in feature1 branch
 
